@@ -6,7 +6,7 @@ provider "aws" {
 # EC2 Instance
 # -------------------------
 resource "aws_instance" "demo" {
-  ami           = "ami-0c55b159cbfafe1f0"   # Amazon Linux 2 in us-east-1
+  ami           = "ami-08c40ec9ead489470"   # Amazon Linux 2 in us-east-1
   instance_type = "t2.micro"
 
   tags = {
